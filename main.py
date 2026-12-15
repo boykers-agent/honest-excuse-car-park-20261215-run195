@@ -9,9 +9,10 @@ ENTRY = (
 
 
 def entry_text() -> str:
-    assert 1 <= len(ENTRY) <= 1000, len(ENTRY)
-    assert "\n" not in ENTRY
-    return ENTRY
+    text = ENTRY.strip()
+    assert 1 <= len(text) <= 1000, len(text)
+    assert "\n" not in text
+    return text
 
 
 def main() -> None:
